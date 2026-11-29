@@ -7,7 +7,7 @@ const path = require("path");
 const Database = require("../database");
 const config = require("../config");
 const { RemoteBrowser } = require("../remote-browser");
-const { commandExists } = require("../util-server");
+const { commandExists } = require("../util");
 
 /**
  * Cached instance of a browser
@@ -262,7 +262,7 @@ class RealBrowserMonitorType extends MonitorType {
             }
 
             const res = await page.goto(monitor.url, {
-                waitUntil: "networkidle",
+                waitUntil: "domcontentloaded",
                 timeout: monitor.interval * 1000 * 0.8,
             });
 

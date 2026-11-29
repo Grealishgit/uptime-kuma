@@ -30,6 +30,7 @@ const Indigo = require("./notification-providers/indigo");
 const HeiiOnCall = require("./notification-providers/heii-oncall");
 const Keep = require("./notification-providers/keep");
 const Kook = require("./notification-providers/kook");
+const Kwtsms = require("./notification-providers/kwtsms");
 const Line = require("./notification-providers/line");
 const LunaSea = require("./notification-providers/lunasea");
 const Matrix = require("./notification-providers/matrix");
@@ -43,6 +44,7 @@ const OneChat = require("./notification-providers/onechat");
 const OneBot = require("./notification-providers/onebot");
 const Ooredoo = require("./notification-providers/ooredoo");
 const Opsgenie = require("./notification-providers/opsgenie");
+const OpsiMate = require("./notification-providers/opsimate");
 const JiraServiceManagement = require("./notification-providers/jira-service-management");
 const PagerDuty = require("./notification-providers/pagerduty");
 const Pumble = require("./notification-providers/pumble");
@@ -67,6 +69,7 @@ const SMSPartner = require("./notification-providers/smspartner");
 const SMSEagle = require("./notification-providers/smseagle");
 const SMSGateway = require("./notification-providers/sms-gateway");
 const SMTP = require("./notification-providers/smtp");
+const MicrosoftGraph = require("./notification-providers/microsoft-graph");
 const Squadcast = require("./notification-providers/squadcast");
 const Stackfield = require("./notification-providers/stackfield");
 const Teams = require("./notification-providers/teams");
@@ -75,6 +78,7 @@ const Telegram = require("./notification-providers/telegram");
 const Teltonika = require("./notification-providers/teltonika");
 const Telnyx = require("./notification-providers/telnyx");
 const Threema = require("./notification-providers/threema");
+const Trigv = require("./notification-providers/trigv");
 const Twilio = require("./notification-providers/twilio");
 const Splunk = require("./notification-providers/splunk");
 const Webhook = require("./notification-providers/webhook");
@@ -102,7 +106,7 @@ const AmootSMS = require("./notification-providers/amootsms");
 const SMSPlanet = require("./notification-providers/sms-planet");
 const SpugPush = require("./notification-providers/spugpush");
 const SMSIR = require("./notification-providers/smsir");
-const { commandExists } = require("./util-server");
+const { commandExists } = require("./util");
 const Whatsapp360messenger = require("./notification-providers/360messenger");
 const Webpush = require("./notification-providers/Webpush");
 const HaloPSA = require("./notification-providers/HaloPSA");
@@ -155,6 +159,7 @@ class Notification {
             new HeiiOnCall(),
             new Keep(),
             new Kook(),
+            new Kwtsms(),
             new Line(),
             new LunaSea(),
             new Matrix(),
@@ -169,6 +174,7 @@ class Notification {
             new Onesender(),
             new Ooredoo(),
             new Opsgenie(),
+            new OpsiMate(),
             new JiraServiceManagement(),
             new PagerDuty(),
             new FlashDuty(),
@@ -195,6 +201,7 @@ class Notification {
             new SMSEagle(),
             new SMSGateway(),
             new SMTP(),
+            new MicrosoftGraph(),
             new Squadcast(),
             new Stackfield(),
             new Teams(),
@@ -203,6 +210,7 @@ class Notification {
             new Teltonika(),
             new Telnyx(),
             new Threema(),
+            new Trigv(),
             new Twilio(),
             new Splunk(),
             new Webhook(),
